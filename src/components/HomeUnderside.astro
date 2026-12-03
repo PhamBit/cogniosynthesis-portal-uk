@@ -5,7 +5,6 @@
  * Change prices here and on the three service pages together.
  */
 import { EMAIL, ICO_NUMBER, ICO_HREF } from '../data/site';
-import products from '../data/products.json';
 
 const prices = [
   { what: 'First conversation', detail: '45 minutes, by phone or in person', price: 'Free', where: 'Before any of the three', href: '/contact/' },
@@ -60,28 +59,6 @@ const prices = [
       Sample audit of a public document, October 2026, redacted.
       <a href="/audits/">How an audit works</a>
     </p>
-  </div>
-</section>
-
-<!-- Also from us -->
-<section class="us us-also" aria-labelledby="us-also-h">
-  <div class="container">
-    <h2 id="us-also-h" class="us-h2">Also from us</h2>
-    <div class="also-grid">
-      <article class="also-card">
-        <p class="us-eyebrow">For festivals</p>
-        <h3>FestivalFocus</h3>
-        <p>A UK festival directory. For organisers, <a href="/products/festivalfocus-ops/">FestivalFocus Ops</a>.</p>
-        <a class="also-link" href="/products/festivalfocus/">Find a festival on FestivalFocus →</a>
-      </article>
-      <article class="also-card">
-        <p class="us-eyebrow">For readers</p>
-        <h3>See what the story left out.</h3>
-        <p>CognioNews: every repair to a story shown in gold, with its source.</p>
-        <a class="also-link" href="https://cognionews.com/" rel="noopener">Read CognioNews →</a>
-      </article>
-    </div>
-    <p class="us-more"><a href="/products/">See all {products.length} products →</a></p>
   </div>
 </section>
 
@@ -275,20 +252,6 @@ const prices = [
   }
 
   /* Also from us */
-  .us-also { background: var(--color-background-section); }
-  .us-also .us-h2 { margin-bottom: var(--spacing-32); }
-  .also-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--spacing-24); }
-  .also-card {
-    background: #ffffff;
-    border: 1px solid var(--color-border-default);
-    border-radius: 12px;
-    padding: var(--spacing-32);
-    display: flex;
-    flex-direction: column;
-  }
-  .also-card h3 { font-size: 24px; font-weight: 600; color: #0e1020; margin: 0 0 var(--spacing-12); }
-  .also-card p { margin: 0 0 var(--spacing-20); }
-  .also-link { margin-top: auto; font-weight: 600; }
   .us-more { margin: var(--spacing-32) 0 0; font-weight: 600; }
 
   /* Who we are */

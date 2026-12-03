@@ -11,22 +11,8 @@ export const COMPANY_LINE =
 export const BOOK_MAILTO =
   `mailto:${EMAIL}?subject=First%20conversation&body=Organisation%3A%0ATown%3A%0AWhich%20of%20the%20three%20(if%20you%20know)%3A%0APreferred%20dates%3A`;
 
-// Order of the product families on the products page.
-export const CATEGORY_ORDER = [
-  'Trust & Governance',
-  'Civic & Cultural Infrastructure',
-  'Individual Sovereignty',
-  'Event Intelligence & Logistics',
-];
-
 // Booking terms shared by the three service pages, as published on the live site (read 26 Nov 2026).
 export const CANCELLATION_TERM =
   'cancel 14 days or more before and your deposit is refunded in full. You can move your date free up to 5 working days before. If you cancel inside 14 days, your deposit carries to one new date within 60 days. Later than 5 working days before, or if there is no room or no one from your team on the day, the full fee carries to one new date within 60 days. If we cancel, you choose a full refund or a new date.';
 export const PAYMENT_TERM =
   'private firms pay a 20% deposit (plus VAT) at booking, which secures your date and is credited to your invoice; we invoice the balance on the day, payable within 30 days. Public bodies book by purchase order, invoiced on the day at 30 days.';
-
-// Product addresses whose "Visit" button is left off the product page (none at present).
-// The six products retired on 18 Nov 2026 (Aligned & Certified, Bio-Debt, FeedMeSafe, My Sovereign Home,
-// OldSchool Search, PAIchip) were taken out of products.json on 26 Nov 2026; their old page addresses
-// forward to /products/ (astro.config.mjs).
-export const PRODUCT_SITES_NOT_OPEN: string[] = [];
