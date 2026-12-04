@@ -2,7 +2,6 @@
 import Layout from '../layouts/BaseLayout.astro';
 import Footer from '../components/Footer.astro';
 import { ICO_NUMBER, ICO_HREF } from '../data/site';
-import products from '../data/products.json';
 ---
 
 <Layout title="About us" description="Cogniosynthesis Portal Ltd is a software company based in Wales, specialising in AI and context-aware analysis.">
@@ -43,13 +42,6 @@ import products from '../data/products.json';
         Whichever you choose, we come to you. Where a machine is used, it is ours: it runs in your building, fully offline,
         sealed from the internet and from your network. Registered with the Information Commission
         (<a href={ICO_HREF} rel="noopener">{ICO_NUMBER}</a>).
-      </p>
-
-      <h2>Also from us</h2>
-      <p>
-        We also build and run {products.length} products, from <a href="/products/festivalfocus/">FestivalFocus</a>, a UK festival
-        directory, to <a href="/products/cognionews/">CognioNews</a>, where every repair to a story is shown in gold, with its source.
-        <a href="/products/">See all products →</a>
       </p>
 
       <h2>The company</h2>
